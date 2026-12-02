@@ -6,6 +6,8 @@
 
 A polished arcade Breakout game for the make.fun bounty **"Make the best arcade game"** (`best-arcade-game-20261201-2000`).
 
+Bounty page: https://make.fun/bounty/best-arcade-game-20261201-2000
+
 ## Play
 
 Open `index.html` in any browser — no install, no internet needed, everything is embedded in one file.
